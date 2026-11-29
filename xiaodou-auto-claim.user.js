@@ -1,10 +1,10 @@
 // ==UserScript==
 // @name         BetterOPC 小豆邀请码自动抢码
 // @namespace    https://betteropc.com/
-// @version      1.1
+// @version      1.2
 // @description  每2秒检查一次小豆邀请码，有码立刻自动揭晓；抢到第1个弹窗响铃通知并继续抢，抢到第2个停
 // @author       小橙
-// @match        https://betteropc.com/ai-products/invite-codes/xiaodou
+// @match        https://betteropc.com/ai-products/invite-codes/xiaodou*
 // @grant        none
 // @run-at       document-idle
 // ==/UserScript==
